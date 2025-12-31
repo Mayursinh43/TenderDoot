@@ -1,0 +1,76 @@
+[
+  {"code": "A", "section": "A", "division": "01", "description": "Agriculture, Forestry and Fishing"},
+  {"code": "01", "section": "A", "division": "01", "description": "Crop and animal production, hunting and related service activities", "parent_code": "A"},
+  {"code": "011", "section": "A", "division": "01", "group_code": "011", "description": "Growing of non-perennial crops", "parent_code": "01"},
+  {"code": "0111", "section": "A", "division": "01", "group_code": "011", "class_code": "0111", "description": "Growing of cereals (except rice), leguminous crops and oil seeds", "parent_code": "011"},
+  {"code": "0112", "section": "A", "division": "01", "group_code": "011", "class_code": "0112", "description": "Growing of rice", "parent_code": "011"},
+  {"code": "0113", "section": "A", "division": "01", "group_code": "011", "class_code": "0113", "description": "Growing of vegetables and melons, roots and tubers", "parent_code": "011"},
+
+  {"code": "C", "section": "C", "division": "10", "description": "Manufacturing"},
+  {"code": "10", "section": "C", "division": "10", "description": "Manufacture of food products", "parent_code": "C"},
+  {"code": "13", "section": "C", "division": "13", "description": "Manufacture of textiles", "parent_code": "C"},
+  {"code": "20", "section": "C", "division": "20", "description": "Manufacture of chemicals and chemical products", "parent_code": "C"},
+  {"code": "26", "section": "C", "division": "26", "description": "Manufacture of computer, electronic and optical products", "parent_code": "C"},
+  {"code": "2620", "section": "C", "division": "26", "group_code": "262", "class_code": "2620", "description": "Manufacture of computers and peripheral equipment", "parent_code": "26"},
+  {"code": "27", "section": "C", "division": "27", "description": "Manufacture of electrical equipment", "parent_code": "C"},
+  {"code": "28", "section": "C", "division": "28", "description": "Manufacture of machinery and equipment n.e.c.", "parent_code": "C"},
+
+  {"code": "F", "section": "F", "division": "41", "description": "Construction"},
+  {"code": "41", "section": "F", "division": "41", "description": "Construction of buildings", "parent_code": "F"},
+  {"code": "4100", "section": "F", "division": "41", "group_code": "410", "class_code": "4100", "description": "Construction of buildings", "parent_code": "41"},
+  {"code": "42", "section": "F", "division": "42", "description": "Civil engineering", "parent_code": "F"},
+  {"code": "4210", "section": "F", "division": "42", "group_code": "421", "class_code": "4210", "description": "Construction of roads and railways", "parent_code": "42"},
+  {"code": "4220", "section": "F", "division": "42", "group_code": "422", "class_code": "4220", "description": "Construction of utility projects", "parent_code": "42"},
+  {"code": "43", "section": "F", "division": "43", "description": "Specialized construction activities", "parent_code": "F"},
+
+  {"code": "G", "section": "G", "division": "45", "description": "Wholesale and Retail Trade"},
+  {"code": "45", "section": "G", "division": "45", "description": "Wholesale and retail trade and repair of motor vehicles and motorcycles", "parent_code": "G"},
+  {"code": "46", "section": "G", "division": "46", "description": "Wholesale trade, except of motor vehicles and motorcycles", "parent_code": "G"},
+  {"code": "47", "section": "G", "division": "47", "description": "Retail trade, except of motor vehicles and motorcycles", "parent_code": "G"},
+
+  {"code": "H", "section": "H", "division": "49", "description": "Transportation and Storage"},
+  {"code": "49", "section": "H", "division": "49", "description": "Land transport and transport via pipelines", "parent_code": "H"},
+  {"code": "50", "section": "H", "division": "50", "description": "Water transport", "parent_code": "H"},
+  {"code": "51", "section": "H", "division": "51", "description": "Air transport", "parent_code": "H"},
+  {"code": "52", "section": "H", "division": "52", "description": "Warehousing and support activities for transportation", "parent_code": "H"},
+
+  {"code": "J", "section": "J", "division": "58", "description": "Information and Communication"},
+  {"code": "58", "section": "J", "division": "58", "description": "Publishing activities", "parent_code": "J"},
+  {"code": "61", "section": "J", "division": "61", "description": "Telecommunications", "parent_code": "J"},
+  {"code": "62", "section": "J", "division": "62", "description": "Computer programming, consultancy and related activities", "parent_code": "J"},
+  {"code": "6201", "section": "J", "division": "62", "group_code": "620", "class_code": "6201", "description": "Computer programming activities", "parent_code": "62"},
+  {"code": "6202", "section": "J", "division": "62", "group_code": "620", "class_code": "6202", "description": "Computer consultancy and computer facilities management activities", "parent_code": "62"},
+  {"code": "6209", "section": "J", "division": "62", "group_code": "620", "class_code": "6209", "description": "Other information technology and computer service activities", "parent_code": "62"},
+  {"code": "63", "section": "J", "division": "63", "description": "Information service activities", "parent_code": "J"},
+
+  {"code": "K", "section": "K", "division": "64", "description": "Financial and Insurance Activities"},
+  {"code": "64", "section": "K", "division": "64", "description": "Financial service activities, except insurance and pension funding", "parent_code": "K"},
+  {"code": "65", "section": "K", "division": "65", "description": "Insurance, reinsurance and pension funding, except compulsory social security", "parent_code": "K"},
+
+  {"code": "M", "section": "M", "division": "69", "description": "Professional, Scientific and Technical Activities"},
+  {"code": "69", "section": "M", "division": "69", "description": "Legal and accounting activities", "parent_code": "M"},
+  {"code": "70", "section": "M", "division": "70", "description": "Activities of head offices; management consultancy activities", "parent_code": "M"},
+  {"code": "71", "section": "M", "division": "71", "description": "Architectural and engineering activities; technical testing and analysis", "parent_code": "M"},
+  {"code": "7110", "section": "M", "division": "71", "group_code": "711", "class_code": "7110", "description": "Architectural and engineering activities and related technical consultancy", "parent_code": "71"},
+  {"code": "72", "section": "M", "division": "72", "description": "Scientific research and development", "parent_code": "M"},
+  {"code": "73", "section": "M", "division": "73", "description": "Advertising and market research", "parent_code": "M"},
+
+  {"code": "N", "section": "N", "division": "77", "description": "Administrative and Support Service Activities"},
+  {"code": "77", "section": "N", "division": "77", "description": "Rental and leasing activities", "parent_code": "N"},
+  {"code": "78", "section": "N", "division": "78", "description": "Employment activities", "parent_code": "N"},
+  {"code": "79", "section": "N", "division": "79", "description": "Travel agency, tour operator and other reservation service activities", "parent_code": "N"},
+  {"code": "80", "section": "N", "division": "80", "description": "Security and investigation activities", "parent_code": "N"},
+  {"code": "81", "section": "N", "division": "81", "description": "Services to buildings and landscape activities", "parent_code": "N"},
+  {"code": "82", "section": "N", "division": "82", "description": "Office administrative, office support and other business support activities", "parent_code": "N"},
+
+  {"code": "O", "section": "O", "division": "84", "description": "Public Administration and Defence"},
+  {"code": "84", "section": "O", "division": "84", "description": "Public administration and defence; compulsory social security", "parent_code": "O"},
+
+  {"code": "P", "section": "P", "division": "85", "description": "Education"},
+  {"code": "85", "section": "P", "division": "85", "description": "Education", "parent_code": "P"},
+
+  {"code": "Q", "section": "Q", "division": "86", "description": "Human Health and Social Work Activities"},
+  {"code": "86", "section": "Q", "division": "86", "description": "Human health activities", "parent_code": "Q"},
+  {"code": "87", "section": "Q", "division": "87", "description": "Residential care activities", "parent_code": "Q"},
+  {"code": "88", "section": "Q", "division": "88", "description": "Social work activities without accommodation", "parent_code": "Q"}
+]
